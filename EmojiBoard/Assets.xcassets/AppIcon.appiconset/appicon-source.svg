@@ -1,0 +1,30 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C4DFF"/>
+      <stop offset="0.5" stop-color="#FF4E8B"/>
+      <stop offset="1" stop-color="#FF8A3D"/>
+    </linearGradient>
+    <radialGradient id="face" cx="0.4" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#FFE24D"/>
+      <stop offset="1" stop-color="#FFB800"/>
+    </radialGradient>
+  </defs>
+
+  <!-- full-bleed background (watchOS masks the icon to a circle) -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- face -->
+  <circle cx="512" cy="512" r="300" fill="url(#face)"/>
+
+  <!-- eyes -->
+  <ellipse cx="410" cy="452" rx="42" ry="58" fill="#3A2600"/>
+  <ellipse cx="614" cy="452" rx="42" ry="58" fill="#3A2600"/>
+  <circle cx="426" cy="434" r="15" fill="#FFFFFF"/>
+  <circle cx="630" cy="434" r="15" fill="#FFFFFF"/>
+
+  <!-- big open smile -->
+  <path d="M 372 566 A 148 148 0 0 0 652 566 Z" fill="#7A1F1F"/>
+  <path d="M 372 566 A 148 148 0 0 0 652 566 Z" fill="none" stroke="#3A2600" stroke-width="10"/>
+  <path d="M 430 638 A 90 60 0 0 0 594 638 Z" fill="#FF5C7A"/>
+</svg>
