@@ -75,7 +75,7 @@ struct PickedStrip: View {
                     // Leading inset so the first emoji sits past the fade when
                     // the strip isn't overflowing; when it is, earlier emojis
                     // scroll under the fade instead of hard-clipping.
-                    Color.clear.frame(width: 22, height: 1)
+                    Color.clear.frame(width: 15, height: 1)
                     ForEach(Array(store.picked.map(String.init).enumerated()), id: \.offset) { _, emoji in
                         Text(emoji)
                             .font(.system(size: 18)) // smaller than the grid, so more fit
@@ -96,7 +96,7 @@ struct PickedStrip: View {
             .mask(
                 HStack(spacing: 0) {
                     LinearGradient(colors: [.clear, .black], startPoint: .leading, endPoint: .trailing)
-                        .frame(width: 18)
+                        .frame(width: 11)
                     Rectangle()
                 }
             )
